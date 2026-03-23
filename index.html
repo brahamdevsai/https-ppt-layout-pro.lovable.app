@@ -1,0 +1,44 @@
+import TableOfContents from "@/components/TableOfContents";
+import SlideTitle from "@/components/slides/SlideTitle";
+import SlideCurrentState from "@/components/slides/SlideCurrentState";
+import SlideFinancialBaseline from "@/components/slides/SlideFinancialBaseline";
+import SlideArchitecture from "@/components/slides/SlideArchitecture";
+import SlideSolutionOverview from "@/components/slides/SlideSolutionOverview";
+import SlideDashboard from "@/components/slides/SlideDashboard";
+import SlideProjectOverview from "@/components/slides/SlideProjectOverview";
+import SlideConfigure from "@/components/slides/SlideConfigure";
+import SlideSimulate from "@/components/slides/SlideSimulate";
+import SlideSCurve from "@/components/slides/SlideSCurve";
+import SlideTornado from "@/components/slides/SlideTornado";
+import SlideAction from "@/components/slides/SlideAction";
+import SlidePLImpact from "@/components/slides/SlidePLImpact";
+
+const Index = () => {
+  return (
+    <div className="flex">
+      <TableOfContents />
+      <main className="ml-64 flex-1 transition-all duration-300">
+        <SlideTitle />
+        <SlideCurrentState />
+        <SlideFinancialBaseline />
+        <SlideArchitecture />
+        <SlideSolutionOverview />
+        <SlideDashboard />
+        <SlideProjectOverview />
+        <SlideConfigure />
+        <SlideSimulate />
+        <SlideSCurve />
+        <SlideTornado />
+        <SlideAction />
+        <SlidePLImpact />
+
+        <footer className="py-8 text-center text-xs text-muted-foreground border-t border-border">
+          <p>WSP Global · AI-Powered Project Forecasting · Confidential · 2025</p>
+          <p className="mt-1">Oracle PPM · Monte Carlo · Infosys Topaz</p>
+        </footer>
+      </main>
+    </div>
+  );
+};
+
+export default Index;
